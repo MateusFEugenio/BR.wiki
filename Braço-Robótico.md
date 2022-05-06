@@ -1,0 +1,1 @@
+O braço robótico é um projeto desenvolvido pelos capítulo de robótico do IEEE UFJF com ntuito de desenvolver habilidades de programação e eletronica nos membros. O proeto é um exoesqueleto de um braço humano onde o mesmo conta com 6 motores DC 6Volts. 
